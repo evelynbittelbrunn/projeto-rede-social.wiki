@@ -6,6 +6,8 @@ A Tags é uma rede social inovadora projetada para oferecer uma experiência per
 
 O nome Tags (do inglês, etiquetas) reflete a essência da plataforma, que organiza e categoriza o conteúdo. Assim como as etiquetas ajudam a identificar e organizar itens, a plataforma usa categorias para agrupar postagens e facilitar a busca por temas específicos, garantindo uma experiência focada e personalizada para cada usuário.
 
+Visualizar documentação (RFC): https://catolicasc-my.sharepoint.com/:w:/g/personal/evelyn_bittelbrunn_catolicasc_edu_br/EbbBevlJHYNAjZyveDPXg5wBVSwFsMNiPA97uzkGjKpxjw?rtime=n7gpFNfD3Eg
+
 ## Problema a ser abordado
 
 A navegação em redes sociais tradicionais enfrenta desafios como:
