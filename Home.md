@@ -2,7 +2,9 @@
 
 ## Visão Geral
 
-A Tags é uma rede social inovadora projetada para oferecer uma experiência personalizada aos usuários, adaptando o conteúdo do feed às suas preferências. Com funcionalidades como personalização do feed, categorização de postagens, filtro por categorias, a plataforma promove conexões significativas entre usuários com interesses similares. Com o foco em conteúdo acertivo, a Tags é construída para proporcionar uma navegação relevante e gratificante, eliminando distrações desnecessárias.
+A Tags é uma rede social inovadora projetada para oferecer uma experiência personalizada, adaptando o conteúdo do feed às preferências dos usuários. Com funcionalidades como personalização do feed, categorização de postagens e filtros por categorias, a plataforma facilita a criação de conexões significativas entre usuários com interesses semelhantes, proporcionando uma navegação mais relevante e gratificante, sem distrações desnecessárias.
+
+O nome Tags (do inglês, etiquetas) reflete a essência da plataforma, que organiza e categoriza o conteúdo. Assim como as etiquetas ajudam a identificar e organizar itens, a plataforma usa categorias para agrupar postagens e facilitar a busca por temas específicos, garantindo uma experiência focada e personalizada para cada usuário.
 
 ## Problema a ser abordado
 
@@ -31,3 +33,7 @@ Fornecer uma rede social que priorize a personalização e facilite conexões ba
 
 ## Objetivos do Projeto
 
+- **Personalizar o Conteúdo**: Garantir que o feed seja ajustado às preferências individuais de cada usuário.
+- **Facilitar a Busca por Categorias**: Permitir que os usuários encontrem rapidamente postagens ou pessoas relacionadas a seus interesses.
+- **Promover Conexões Significativas**: Estimular interações entre usuários com interesses compartilhados.
+- **Aumentar a Eficiência da Navegação**: Reduzir o tempo gasto com conteúdos irrelevantes, proporcionando uma experiência mais focada e produtiva.
