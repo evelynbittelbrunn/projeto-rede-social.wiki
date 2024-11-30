@@ -37,3 +37,7 @@ Fornecer uma rede social que priorize a personalização e facilite conexões ba
 - **Facilitar a Busca por Categorias**: Permitir que os usuários encontrem rapidamente postagens ou pessoas relacionadas a seus interesses.
 - **Promover Conexões Significativas**: Estimular interações entre usuários com interesses compartilhados.
 - **Aumentar a Eficiência da Navegação**: Reduzir o tempo gasto com conteúdos irrelevantes, proporcionando uma experiência mais focada e produtiva.
+
+## Documentação (RFC)
+
+Visualizar documentação (RFC): https://catolicasc-my.sharepoint.com/:w:/g/personal/evelyn_bittelbrunn_catolicasc_edu_br/EbbBevlJHYNAjZyveDPXg5wBVSwFsMNiPA97uzkGjKpxjw?rtime=n7gpFNfD3Eg
